@@ -1,0 +1,64 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* ATM Box */
+.atm {
+  background:  rgba(255,255,255,0.05);
+  padding: 30px;
+  border-radius: 15px;
+  width: 320px;
+   backdrop-filter: blur(10px);
+  text-align: center;
+  box-shadow: 0 0 25px #15db3666;
+}
+
+.hidden {
+  display: none;
+}
+
+h2 {
+  margin-bottom: 10px;
+}
+
+h3 {
+  color: green;
+}
+
+/* Inputs */
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 15px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* Buttons */
+button {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 8px;
+   background: linear-gradient(45deg, #00f7ff, #22c55e);
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #203a43;
+}
+
+/* Message */
+#message, #loginMsg {
+  margin-top: 10px;
+  font-weight: bold;
+}

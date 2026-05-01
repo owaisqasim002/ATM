@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Pro ATM</title>
+<link rel="stylesheet" href="atm.css">
+</head>
+<body>
+
+<!-- LOGIN SCREEN -->
+<div class="atm" id="loginBox">
+  <h2>🔐 Enter PIN</h2>
+  <input type="password" id="pin" placeholder="Enter PIN">
+  <button onclick="login()">Login</button>
+  <p id="loginMsg"></p>
+</div>
+
+<!-- ATM DASHBOARD -->
+<div class="atm hidden" id="atmBox">
+  <h2>🏧 Welcome to ATM</h2>
+  <h3 id="balance">Balance: Rs. 1,0000000</h3>
+
+  <input type="number" id="amount" placeholder="Enter Amount">
+
+  <button onclick="deposit()">💰 Deposit</button>
+  <button onclick="withdraw()">💸 Withdraw</button>
+  <button onclick="logout()">🔒 Logout</button>
+ 
+
+  <div id="message"></div>
+</div>
+
+<script src="atm app.js"></script>
+</body>
+</html>
